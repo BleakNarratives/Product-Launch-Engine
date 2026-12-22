@@ -80,7 +80,7 @@ Product-Launch-Engine/
 
 ```bash
 # Ensure integration bus is available
-cd /home/bleaknarratives/RootBase
+cd ~/RootBase
 python3 -c "from integration_bus import MessageBus; print('Bus OK')"
 
 # Install dependencies
@@ -91,11 +91,11 @@ pip install pyyaml jinja2 docker requests
 
 ```bash
 # Navigate to the product directory
-cd /home/bleaknarratives/The-Werkz/Product-Launch-Engine
+cd ~/The-Werkz/Product-Launch-Engine
 
 # Launch a project (e.g., OutcLaw)
 python3 scripts/launch.py \
-    --project /home/bleaknarratives/The-Werkz/OutcLaw \
+    --project ~/The-Werkz/OutcLaw \
     --name outclaw-saas \
     --target fly.io \
     --tier saas
@@ -342,7 +342,7 @@ Each platform has optimized configurations:
 
 ```bash
 python3 scripts/launch.py \
-    --project /home/bleaknarratives/The-Werkz/OutcLaw \
+    --project ~/The-Werkz/OutcLaw \
     --name outclaw-legal \
     --target fly.io \
     --tier saas \
@@ -354,7 +354,7 @@ python3 scripts/launch.py \
 
 ```bash
 python3 scripts/launch.py \
-    --project /home/bleaknarratives/The-Werkz/Official-Vertical-AI-Boardroom \
+    --project ~/The-Werkz/Official-Vertical-AI-Boardroom \
     --name vertical-ai-api \
     --target fly.io \
     --tier api \
@@ -366,7 +366,7 @@ python3 scripts/launch.py \
 
 ```bash
 python3 scripts/validate.py \
-    --project /home/bleaknarratives/Whorl \
+    --project ~/Whorl \
     --strict
 ```
 
@@ -402,6 +402,6 @@ MIT License - Same as RootBase projects
 ## References
 
 - [OutcLaw](https://github.com/bleaknarratives/OutcLaw) - Reference implementation
-- [Payment System](/home/bleaknarratives/payment_system) - Billing infrastructure
-- [Integration Bus](/home/bleaknarratives/RootBase/integration_bus.py) - Multi-agent coordination
+- [Payment System](~/payment_system) - Billing infrastructure
+- [Integration Bus](~/RootBase/integration_bus.py) - Multi-agent coordination
 - [Fly.io Docs](https://fly.io/docs) - Deployment target
